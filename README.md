@@ -146,4 +146,4 @@ build/
 
 Quando criar o repo:
 
-chore: initialize COTEX core infrastructure
+chore: initialize COTEX core infrastructure# cortex-core
